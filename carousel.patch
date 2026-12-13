@@ -1,0 +1,34 @@
+--- a/index.html
++++ b/index.html
+@@ -18,7 +18,11 @@
+           <p>Taavi.olmet@example.com</p>
+         </address>
+       </div>
+-      <img class="portrait" src="assets/images/portree.jpg" alt="Taavi Olmet" width="244" height="244">
++      <button class="portrait photo-button" id="cv-photo-button" type="button" aria-label="Näita järgmist pilti">
++        <img id="cv-photo" src="assets/images/portree.jpg" alt="Taavi Olmeti portree" width="244" height="244">
++        <span class="photo-hint" aria-hidden="true">Vaheta pilti ↻</span>
++      </button>
++      <span class="visually-hidden" id="cv-photo-status" role="status"></span>
+     </header>
+ 
+     <section class="letter" aria-labelledby="letter">
+@@ -89,5 +93,6 @@
+       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+     </footer>
+   </main>
++  <script src="carousel.js"></script>
+ </body>
+ </html>
+--- a/style.css
++++ b/style.css
+@@ -69,3 +69,9 @@
+   .sidebar { padding: 0 0 0 1rem; }
+   .footer { margin-top: 3.5rem; }
+ }
++
++.photo-button { position: relative; padding: 0; border: 0; background: none; overflow: hidden; cursor: pointer; }
++.photo-button img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
++.photo-button:focus-visible { outline: 3px solid #bd3539; outline-offset: 4px; }
++.photo-hint { position: absolute; bottom: 12%; left: 50%; translate: -50%; white-space: nowrap; padding: .3rem .6rem; border-radius: 1rem; background: #222; color: white; }
++.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
