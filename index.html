@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Taavi Olmet | CV</title>
+  <title>CV</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,11 +11,13 @@
     <header class="intro">
       <div>
         <p class="eyebrow">Elulookirjeldus</p>
-        <h1>Taavi Olmet</h1>
+        <h1 id="cv-name"></h1>
         <p class="tagline">Mõõdistaja/paigaldaja. Muudan köögid luksulikuks</p>
         <address>
           <p>Tallinn / +372 5550 000</p>
-          <p>Taavi.olmet@example.com</p>
+          <p id="cv-age"></p>
+          <p id="cv-email"></p>
+          <p id="cv-profile-error" role="status" hidden></p>
         </address>
       </div>
      <button class="portrait photo-button" id="cv-photo-button" type="button" aria-label="Näita järgmist pilti">
@@ -93,5 +95,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
     </footer>
   </main>
-  <script src="carousel.js"></script></body>
+  <script src="carousel.js"></script>
+  <script src="profile.js"></script>
+</body>
   </html>
